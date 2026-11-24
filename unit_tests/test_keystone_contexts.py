@@ -140,6 +140,8 @@ class TestKeystoneContexts(CharmTestCase):
             'ipv6_enabled': True,
             'local_host': '127.0.0.1',
             'haproxy_host': '0.0.0.0',
+            'haproxy_check_timeout': '9000',
+            'haproxy_check_inter': '',
             'stat_port': '8888',
             'stat_password': 'abcdefghijklmnopqrstuvwxyz123456',
             'service_ports': {
